@@ -41,20 +41,6 @@ npm install
 npm run tauri dev
 ```
 
-GUI preview only:
-
-```bash
-cd apps/desktop
-npm install
-npm run dev
-```
-
-Rust tests:
-
-```bash
-cargo test --workspace
-```
-
 ## Commands
 
 Exact Windows run, installer, GitHub publish, and release commands are in
