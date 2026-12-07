@@ -1,0 +1,116 @@
+.overlay-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: start center;
+  padding: min(12vh, 110px) 20px 20px;
+  background: rgba(0, 0, 0, 0.62);
+  backdrop-filter: blur(8px);
+}
+
+.search-overlay {
+  width: min(680px, 100%);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  border-radius: 14px;
+  background: #141417;
+  box-shadow: var(--shadow);
+}
+
+.overlay-search {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 0 12px 0 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.overlay-search svg {
+  color: var(--faint);
+}
+
+.overlay-search input {
+  width: 100%;
+  min-width: 0;
+  height: 56px;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 16px;
+}
+
+.overlay-search button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--muted);
+}
+
+.overlay-search button:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+
+.overlay-results {
+  display: grid;
+  padding: 6px;
+}
+
+.overlay-results > button {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+  border: 0;
+  border-radius: 9px;
+  padding: 9px 10px;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+}
+
+.overlay-results > button:hover {
+  background: var(--surface-hover);
+}
+
+.overlay-results strong,
+.overlay-results small {
+  display: block;
+}
+
+.overlay-results strong {
+  font-weight: 650;
+}
+
+.overlay-results small {
+  overflow: hidden;
+  margin-top: 2px;
+  color: var(--muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.overlay-empty {
+  margin: 0;
+  padding: 26px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.overlay-foot {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 16px;
+  border-top: 1px solid var(--border);
+  background: #101013;
+  color: var(--muted);
+  font-size: 12px;
+}

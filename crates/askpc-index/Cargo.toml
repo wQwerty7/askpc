@@ -1,0 +1,14 @@
+[package]
+name = "askpc-index"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Folder scanning and Tantivy search index for askpc"
+
+[dependencies]
+askpc-core = { path = "../askpc-core" }
+askpc-parsers = { path = "../askpc-parsers" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tantivy = { workspace = true }
+walkdir = { workspace = true }

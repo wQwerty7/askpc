@@ -1,0 +1,12 @@
+[package]
+name = "askpc-parsers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "File text extraction for askpc"
+
+[dependencies]
+askpc-core = { path = "../askpc-core" }
+serde = { workspace = true }
+lopdf = { workspace = true }
+zip = { workspace = true }

@@ -1,0 +1,20 @@
+:root {
+  color-scheme: dark;
+  --bg: #050505;
+  --surface: #0c0c0e;
+  --surface-2: #121215;
+  --surface-3: #1a1a1e;
+  --surface-hover: #191a1f;
+  --text: #f5f5f4;
+  --muted: #a8a8b0;
+  --faint: #74747e;
+  --border: #202024;
+  --border-strong: #34343a;
+  --accent: #ffffff;
+  --accent-soft: rgba(255, 255, 255, 0.07);
+  --mark: rgba(255, 255, 255, 0.88);
+  --green: #4cc38a;
+  --radius: 10px;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+  --shadow-small: 0 12px 34px rgba(0, 0, 0, 0.38);
+}
